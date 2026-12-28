@@ -3,15 +3,21 @@ package org.example;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+    public static void main() {
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
-        }
+
+
+        Palm laura= new Palm("Laura", 5);
+        System.out.println(laura.getName());
+        Palm olof= new Palm( "Olof", 1);
+        System.out.println("Name: " + olof.getName());
+        System.out.println("Length: "  +olof.getLength()+ "m");
+        Cactus igge= new Cactus("Igge" ,0.2);
+        System.out.println("Name: " + igge.getName() +   "\nLength: " + igge.getLength() );
+        Carnivorous meatloaf= new Carnivorous("Meatloaf", 0.7);
+        System.out.println("Name: "+ meatloaf.getName() + "\nLength: " + meatloaf.getLength());
+        System.out.println(laura.CalculateLiquid());
+        System.out.println(igge.CalculateLiquid());
+        System.out.println(meatloaf.CalculateLiquid());
     }
 }

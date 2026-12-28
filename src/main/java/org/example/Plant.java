@@ -1,24 +1,23 @@
 package org.example;
 
-public class greenest {
-     static void main (String[] args){
-
-        public class Plant {
+        public abstract class Plant {
 
             private String name;
             private double length;
 
-            public Plant(String name, double length){
-                this.name= name;
-                this.length= length;
+            public Plant(String name, double length) {
+                this.name = name;
+                this.length = length;
             }
-            public  String getName(){
+
+            public String getName() {
                 return name;
             }
 
-            public  double getLength(){
+            public double getLength() {
                 return length;
             }
+
+            public abstract double CalculateLiquid();
+
         }
-    }
-}

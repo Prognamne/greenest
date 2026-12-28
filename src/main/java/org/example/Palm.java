@@ -1,4 +1,5 @@
-import org.example.Plant;
+package org.example;
+
 
 public class Palm extends Plant {
 
@@ -6,7 +7,10 @@ public class Palm extends Plant {
         super(name, length);
 
     }
+    @Override
+    public double CalculateLiquid(){
+        return 0.5 * getLength();
+    }
 }
-
 
 
