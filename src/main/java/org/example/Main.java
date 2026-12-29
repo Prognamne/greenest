@@ -1,23 +1,22 @@
 package org.example;
-
+import java.util.List;
+import java.util.ArrayList;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main() {
 
+        List<Plant> flora = new ArrayList<>();
+        flora.add(new Cactus("Igge ", 0.2));
+        flora.add(new Palm("Laura ", 5));
+        flora.add(new Carnivorous("Meatloaf", 0.7));
+        flora.add(new Palm ("Olof", 1));
+
+        for (Plant green : flora) {
+            System.out.println("Name: " + green.getName());
+            System.out.println("liquid: " + green.CalculateLiquid());
+        }
 
 
-        Palm laura= new Palm("Laura", 5);
-        System.out.println(laura.getName());
-        Palm olof= new Palm( "Olof", 1);
-        System.out.println("Name: " + olof.getName());
-        System.out.println("Length: "  +olof.getLength()+ "m");
-        Cactus igge= new Cactus("Igge" ,0.2);
-        System.out.println("Name: " + igge.getName() +   "\nLength: " + igge.getLength() );
-        Carnivorous meatloaf= new Carnivorous("Meatloaf", 0.7);
-        System.out.println("Name: "+ meatloaf.getName() + "\nLength: " + meatloaf.getLength());
-        System.out.println(laura.CalculateLiquid());
-        System.out.println(igge.CalculateLiquid());
-        System.out.println(meatloaf.CalculateLiquid());
     }
 }
